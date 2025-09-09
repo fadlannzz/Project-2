@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:background="#3F51B5"
+        android:gravity="center"
+        android:text="@string/jdl"
+        android:textColor="@color/white"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.101"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.053" />
+
+    <EditText
+        android:id="@+id/N1"
+        android:layout_width="match_parent"
+        android:layout_height="78dp"
+        android:hint="Nama Nasabah"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/x1"
+        android:layout_width="match_parent"
+        android:layout_height="73dp"
+        android:hint="Masukkan Nomor Rekening"
+        android:inputType="number"
+        android:textSize="30sp" />
+
+    <RadioGroup
+        android:id="@+id/A1"
+        android:layout_width="match_parent"
+        android:layout_height="403dp"
+
+        android:layout_weight="1">
+
+        <RadioButton
+            android:id="@+id/b1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BNI"
+            android:textSize="45sp" />
+
+        <RadioButton
+            android:id="@+id/b2"
+            android:layout_width="match_parent"
+            android:layout_height="72dp"
+            android:text="BRI"
+            android:textSize="45sp" />
+
+        <RadioButton
+            android:id="@+id/b3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BCA"
+            android:textSize="45sp" />
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/button1"
+        android:layout_width="297dp"
+        android:layout_height="59dp"
+        android:layout_gravity="center"
+        android:backgroundTint="#3F51B5"
+        android:paddingLeft="20dp"
+        android:text="Save"
+        android:textColor="@color/white"
+        app:cornerRadius="0dp" />
+
+
+</LinearLayout>
